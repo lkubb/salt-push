@@ -1,4 +1,4 @@
-FROM ghcr.io/cdalvaro/docker-salt-master:3008.3@sha256:75e4bea95dea9c2bd5482d51b787bb6f225bec99a8bd75584f9fb3593243ca06
+FROM ghcr.io/cdalvaro/docker-salt-master:3008.6_3@sha256:246892985f7248d380db1a8ef625ec748a2e191bc8086d64f475fba6aaf1dc4d
 
 # Space-separated pip specs baked into the Salt onedir at build time.
 # Same name/semantics as the runtime env var honored by the entrypoints;
